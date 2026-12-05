@@ -7,3 +7,15 @@ MIT 许可适用于老夏AI工作台有权授权的本项目原创应用代码�
 - 原创代码 MIT 授权不改变前述第三方许可。使用或重新分发安装包时须遵守适用的各项条款。
 
 感谢所有上游开源项目和贡献者。
+
+---
+
+# Third-party notices (English)
+
+The MIT license applies to original application code and build documentation that Lao Xia AI Workbench is entitled to license. Third-party packages, models and trademarks remain under their own terms.
+
+- SenseVoiceSmall is from Alibaba Group / FunASR, distributed here in its sherpa-onnx conversion. The model name, author and FunASR Model Open Source License Agreement are preserved. See assets.json for exact model sources and checksums, and the license file inside the source ZIP.
+- sherpa-onnx, Node.js, ONNX Runtime, Silero VAD, eSpeak NG, piper-phonemize and other dependencies retain their licenses. See the source ZIP's licenses directory and third-party-sources.json. Corresponding third-party source archives and notices are included in the Intel installer.
+- The MIT license for the original code does not alter third-party obligations. Comply with applicable licenses when using or redistributing the bundle.
+
+Thanks to the upstream projects and contributors.

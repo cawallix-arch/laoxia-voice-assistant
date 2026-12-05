@@ -24,3 +24,34 @@
 ## 许可
 
 本项目原创代码按 [MIT License](LICENSE) 分享。模型和第三方组件沿用各自许可，详情见 [第三方声明](THIRD_PARTY_NOTICES.md)。
+
+---
+
+# Lao Xia Voice & Screen Assistant v1.10.0 (build 29)
+
+A small macOS menu-bar utility combining dictation, text-to-speech, audio recording, and screen recording.
+
+**The ready-to-install build supports Intel Mac (x86-64) and macOS 15 or later only.** The source archive is available for adaptation to Apple Silicon, Windows, and Linux. These platforms have not been validated.
+
+## Features
+
+- **Dictation across applications:** focus a text field, hold Option (Alt) to speak, then release to finish. Transcribed text is inserted where supported; custom text fields may behave differently.
+- **Text-to-speech:** currently reads text in the assistant's own dialog.
+- **Audio recording:** record system audio or independently record a built-in/external microphone recognized by macOS.
+- **Screen recording and game commentary:** save the video and system sound as an MP4 and microphone commentary as a separate, time-aligned WAV for editing.
+
+Basic speech recognition runs locally. macOS permissions are required for microphone recording, screen/system audio capture, and accessibility-based text insertion.
+
+## Download and installation
+
+Go to [Releases](https://github.com/cawallix-arch/laoxia-voice-assistant/releases).
+
+- Intel installer: `laoxia-voice-assistant-v1.10.0-b29-macOS15-Intel.zip`. Unzip and move the App to Applications or another application directory. Quit the previous version before opening this one. It uses a fixed self-signed certificate and has not been notarized by Apple. Verify the SHA-256 checksum and use macOS's per-app confirmation if required.
+- Source and porting guide: `laoxia-voice-source-v1.10.0-b29-github.zip`. Start with SKILL.md and the build/porting documentation. Adapt permissions, shortcuts, recording and desktop integration to the target platform.
+- SHA-256 checksums: `SHA256SUMS.txt` in the repository and `voice-SHA256SUMS.txt` in the Release.
+
+This is an early public release. Please report issues with your hardware, OS version, app and steps to reproduce.
+
+## License
+
+Original code and documentation owned by Lao Xia AI Workbench are available under the [MIT License](LICENSE). Third-party software and weights remain subject to their respective licenses. See the [third-party notices](THIRD_PARTY_NOTICES.md).
