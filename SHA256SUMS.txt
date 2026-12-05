@@ -1,2 +1,3 @@
-de91011ce25975f1fd89ea891d3402ae766abd011451efe6a9000836d012af0e  laoxia-voice-assistant-v1.10.0-b29-macOS15-Intel.zip
-30af2e95aa45ec1a005e5abcb69693e14fabf0ed77113639c2ed27436dcec7ca  laoxia-voice-source-v1.10.0-b29-github.zip
+c460a627ff5f161a753b03b849fc8c345aea749db30c1a58fb3c9cfc612c9734  laoxia-voice-assistant-v1.10.0-b29-macOS15-Intel-with-notices.zip
+6767bac7ea43bd4dbe0d7b396828ffb26db6b6e5c9d99337578be1fc9fe6f8e4  laoxia-voice-source-v1.10.0-b29-licensed.zip
+906f116d1fe716c69725876a0e8d2af53f7c27fb628b5c993d9c5cf0c23edd0b  voice-model-and-third-party-licenses.zip

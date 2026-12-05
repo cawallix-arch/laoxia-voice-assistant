@@ -6,6 +6,9 @@ MIT 许可适用于老夏AI工作台有权授权的本项目原创应用代码�
 - sherpa-onnx、Node.js、ONNX Runtime、Silero VAD、eSpeak NG、piper-phonemize 等组件各自适用随包的许可。完整清单及第三方对应源码记录见 源码 ZIP 内 licenses/ 与 licenses/third-party-sources.json。Intel 安装包内同时保留相应第三方源码归档和许可。
 - 原创代码 MIT 授权不改变前述第三方许可。使用或重新分发安装包时须遵守适用的各项条款。
 
+
+- DeepSeek Harness（MIT）提供原语音模块的模型获取和固定版本清单。详见 [模型来源及许可 / Model provenance](MODEL_LICENSES.md)，保留 [DeepSeek MIT notice](https://github.com/deepseek-ai/deepseek-harness/blob/687f282e8625c6b8d11ff58211a90524be2e4317/LICENSE)。
+
 感谢所有上游开源项目和贡献者。
 
 ---

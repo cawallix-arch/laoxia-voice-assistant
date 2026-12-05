@@ -1,4 +1,4 @@
-# 老夏声画助手 v1.10.0
+# 老夏声画助手 v1.10.0 | Lao Xia Voice & Screen Assistant
 
 我做了一个 Mac 菜单栏小工具，把语音输入、文字朗读、录音和录屏放在一起。刚出炉，感兴趣、不怕折腾的朋友可以玩玩。
 
@@ -17,9 +17,11 @@
 
 请在 [Releases](https://github.com/cawallix-arch/laoxia-voice-assistant/releases) 下载对应版本。
 
-- **Intel Mac 安装包** `laoxia-voice-assistant-v1.10.0-b29-macOS15-Intel.zip`。解压后将 App 放到「应用程序」或自己的应用程序目录，打开后在菜单栏找到它。已有安装请先退出旧版。首次打开遇到系统提示时，使用 macOS 提供的单应用确认流程。
-- **源码技能包** `laoxia-voice-source-v1.10.0-b29-github.zip`。从 `SKILL.md` 和构建说明开始。先验证目标系统上的离线识别，再适配该系统的权限、录屏、快捷键和窗口。
+- **Intel Mac 安装包** `laoxia-voice-assistant-v1.10.0-b29-macOS15-Intel-with-notices.zip`。解压后将 App 放到「应用程序」或自己的应用程序目录，打开后在菜单栏找到它。已有安装请先退出旧版。首次打开遇到系统提示时，使用 macOS 提供的单应用确认流程。
+- **源码技能包** `laoxia-voice-source-v1.10.0-b29-licensed.zip`。从 `SKILL.md` 和构建说明开始。先验证目标系统上的离线识别，再适配该系统的权限、录屏、快捷键和窗口。
 - **文件校验** `SHA256SUMS.txt`。
+
+**模型来源与合规 / Model provenance and licensing:** 本地语音模型最初通过 DeepSeek Harness 取得，权重来自 SenseVoiceSmall 和 Silero VAD。详见 [模型来源与许可声明 / Model provenance and licenses](MODEL_LICENSES.md)。
 
 ## 许可
 
@@ -46,9 +48,9 @@ Basic speech recognition runs locally. macOS permissions are required for microp
 
 Go to [Releases](https://github.com/cawallix-arch/laoxia-voice-assistant/releases).
 
-- Intel installer: `laoxia-voice-assistant-v1.10.0-b29-macOS15-Intel.zip`. Unzip and move the App to Applications or another application directory. Quit the previous version before opening this one. It uses a fixed self-signed certificate and has not been notarized by Apple. Verify the SHA-256 checksum and use macOS's per-app confirmation if required.
-- Source and porting guide: `laoxia-voice-source-v1.10.0-b29-github.zip`. Start with SKILL.md and the build/porting documentation. Adapt permissions, shortcuts, recording and desktop integration to the target platform.
-- SHA-256 checksums: `SHA256SUMS.txt` in the repository and `voice-SHA256SUMS.txt` in the Release.
+- Intel installer: `laoxia-voice-assistant-v1.10.0-b29-macOS15-Intel-with-notices.zip`. Unzip and move the App to Applications or another application directory. Quit the previous version before opening this one. It uses a fixed self-signed certificate and has not been notarized by Apple. Verify the SHA-256 checksum and use macOS's per-app confirmation if required.
+- Source and porting guide: `laoxia-voice-source-v1.10.0-b29-licensed.zip`. Start with SKILL.md and the build/porting documentation. Adapt permissions, shortcuts, recording and desktop integration to the target platform.
+- SHA-256 checksums: `SHA256SUMS.txt` in the repository and `voice-licensed-SHA256SUMS.txt` in the Release.
 
 This is an early public release. Please report issues with your hardware, OS version, app and steps to reproduce.
 
